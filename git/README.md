@@ -1,40 +1,51 @@
-# SAFABIN Waste Management
+# Team Neon: SAFABIN Waste Management
 
-**Hackathon Milestone 1: front-end prototype**
+**Less waste. Cleaner communities.**
 
-We are a small team working to prevent pollution and build proper waste management for households, streets and communities.
+SAFABIN is a community website for reducing waste in homes and streets. It helps people identify their waste, learn how to reuse it, and arrange for scrap to be sold or picked up. It is all in one HTML file and works on phones and PCs.
 
-## What works now
-- Front page: introduction, why it matters, how it works, waste categories and scroll arrow
-- About Us page with our aim
-- Dashboard with a clickable icon taskbar and a screen for each icon
-- Profile: photo upload and name, phone, location and email (saved in your browser)
+## Problem
 
-## Phone and computer layouts
-There is **one `index.html`** for both. CSS media queries switch the layout by screen width.
+1. **Everything gets mixed together at home.** Mixed waste is dirty and harder to recover.
+2. **Weak infrastructure and mixed pickup.** Waste separated at home may be mixed again during collection.
+3. **Overwhelmed landfills and environmental damage.** Mixed waste fills landfills and pollutes soil, water and air.
+4. **Health, social conflict and high costs.** Poorly managed waste can spread disease, cause disputes and cost more to handle.
 
-| Width | Layout |
+## What's On It
+
+| Page | What it does |
 |---|---|
-| Above 1000px | Dashboard cards side by side, vertical taskbar on the left |
-| 701px to 1000px | Dashboard cards stack, taskbar stays on the left |
-| 700px and below | Phone layout: taskbar moves to the bottom, content sits above it |
+| Front page and About us | Introduce the initiative and lead into the app |
+| Home | Shows the main message |
+| Scan it | AI looks at the live camera or a photo, sorts items into Compost, Plastic, Paper, Glass, Metal or Other, and suggests ways to reuse them |
+| Reports | Turns your scans into a pie chart, summary, 7-day view, most scanned items and a downloadable log |
+| Pickup | Take a location-stamped photo, list scrap with estimated prices in rupees, pin your location on a map, and message a scrap buyer or request a truck |
+| Messages | A sample chat only. Nothing is actually sent |
+| Profile and accounts | Sign up or log in with a phone number and password, one account per number |
 
-## Run it
-Download the files and open `index.html` in a browser. No installation is needed.
+## How It Works
 
-## Publish with GitHub Pages
-1. Create a public repository and upload `index.html` and `README.md` to its root.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
-4. Wait a few minutes for the site link to appear on that page.
+1. Sign up or log in with your phone number.
+2. Open **Scan it** and use the camera or choose a photo.
+3. The AI sorts the item and suggests how to reuse it.
+4. Check **Reports** to see what you have scanned.
+5. Open **Pickup** to list your scrap, pin your location and contact a buyer or request a truck.
 
-## Not built yet (next milestones)
-- Scanning items to identify their waste category
-- Live map of drop-off points
-- Real accounts, sign-in and a database
-- Pickups and waste tracking
-- Content for the empty dashboard cards
+## How to Run It
 
-The front page describes some of these features as part of our plan.
+1. Download this repository.
+2. Open a terminal in the folder that contains `index.html`.
+3. Run `python -m http.server 8000`
+4. Open `http://localhost:8000` and allow camera and location access.
 
-Built with HTML, CSS and JavaScript.
+## Built With
+
+- HTML, CSS and JavaScript
+- AI tools used during development: ChatGPT, Claude, Gemini and Antigravity
+
+## Limitations
+
+- AI sorting can be wrong, so check the result.
+- Prices are estimates. Confirm them with your buyer.
+- The Messages page is a demonstration.
+- Figures marked as samples on the site are not real measurements.
